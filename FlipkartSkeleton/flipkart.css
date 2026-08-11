@@ -1,0 +1,182 @@
+*{
+    width:100%;
+}
+
+.header{
+    width:100%;
+    height:40px;
+    background-color: #2874f0;
+    padding:10px;
+}
+
+.b1{
+    width:80px;
+    height:35px;
+    margin-left:20px;
+    background-color: #2874f0;
+    border-radius: 5px;
+    display:inline-block;
+    color:#ffffff;
+    font-family: Arial, sans-serif;
+    font-weight:700;
+    font-style:italic;
+    font-size:18px;
+    text-align:center;
+    line-height:35px;
+}
+
+.b1::before{
+    content:"Flipkart";
+}
+
+.b2{
+    width:80px;
+    height:35px;
+    margin-left:5px;
+    background-color: #2874f0;
+    border-radius: 5px;
+    display:inline-block;
+    color:#ffe11b;
+    font-family: Arial, sans-serif;
+    font-style:italic;
+    font-size:11px;
+    font-weight:600;
+    text-align:center;
+    line-height:35px;
+}
+
+.b2::before{
+    content:"Explore Plus";
+}
+
+.b3{
+    width:350px;
+    height:35px;
+    border-radius:5px;
+    margin-left:60%;
+    background-color: #ffffff;
+    display:inline-block;
+    color:#878787;
+    font-family: Arial, sans-serif;
+    font-size:13px;
+    line-height:35px;
+    padding-left:10px;
+}
+
+.b3::before{
+    content:"Search for products, brands and more";
+}
+
+.outer1{
+    width:100%;
+    height:40px;
+    background-color: #ffffff;
+    padding:10px;
+}
+
+.b4{
+    width:60%;
+    height:35px;
+    margin-left:5px;
+    background-color: #f5f5f5;
+    border-radius: 5px;
+    display:inline-block;
+    color:#212121;
+    font-family: Arial, sans-serif;
+    font-size:13px;
+    text-align:center;
+    line-height:35px;
+}
+
+.b4::before{
+    content:"Electronics";
+}
+
+.b5{
+    width:8%;
+    height:35px;
+    margin-left:50px;
+    background-color: #f5f5f5;
+    border-radius: 5px;
+    display:inline-block;
+    color:#212121;
+    font-family: Arial, sans-serif;
+    font-size:13px;
+    text-align:center;
+    line-height:35px;
+}
+
+.b5::before{
+    content:"Fashion";
+}
+
+.b6{
+    width:8%;
+    height:35px;
+    margin-left:50px;
+    background-color: #f5f5f5;
+    border-radius: 5px;
+    display:inline-block;
+    color:#212121;
+    font-family: Arial, sans-serif;
+    font-size:13px;
+    text-align:center;
+    line-height:35px;
+}
+
+.b6::before{
+    content:"Home";
+}
+
+.b7{
+    width:8%;
+    height:35px;
+    margin-left:50px;
+    background-color: #f5f5f5;
+    border-radius: 5px;
+    display:inline-block;
+    color:#212121;
+    font-family: Arial, sans-serif;
+    font-size:13px;
+    text-align:center;
+    line-height:35px;
+}
+
+.b7::before{
+    content:"Appliances";
+}
+
+ /* 3rd row */
+.outer2{
+    width:100%;
+    height:60px;
+    background-color: #ffffff;
+    padding:5px;
+}
+
+.c{
+    width:90px;
+    height:60px;
+    border-radius: 3px;
+    margin-left:5px;
+    background-color: #f5f5f5;
+    display:inline-block;
+    border:1px solid #e0e0e0;
+}
+
+.outer3{
+    width:100%;
+    height:250px;
+    background-color:#f1f3f6;
+    padding:20px;
+}
+
+.d1{
+    width:30%;
+    height:250px;
+    display:inline-block;
+    margin-left:20px;
+    border-radius:10px;
+    background-color: #2874f0;
+    background-image: linear-gradient(135deg, #2874f0, #56ccf2);
+}
